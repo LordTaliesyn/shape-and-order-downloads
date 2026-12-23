@@ -1,0 +1,10 @@
+SHAPE AND ORDER: TERMS OF USE
+
+Copyright 2026, the owner of the repository LordTaliesyn/shape-and-order. All rights reserved.
+
+Anyone who downloads this program from the owner's own download page, or is given a copy by the
+owner, may install it and use it for themselves. You may not pass copies of it on to others, publish it, or put it up for
+download, whole or in part, unless the owner has allowed it. Send people to the download page instead.
+
+These terms are for the program and its lessons, films and recordings. The parts made by others,
+such as the Godot Engine and the fonts, stay under their own licences, which are in licences.txt.
