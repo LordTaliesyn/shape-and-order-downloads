@@ -1,18 +1,43 @@
-# Shape and Order
+# Ground to Frontier
 
-A tutorial for Windows and Linux that teaches topology, lattices and ring theory, from first ideas to current research. It has 49 lessons with films, spoken readings, exercises and hands-on pieces, and works without a network.
+Ground to Frontier is a program for Windows and Linux that teaches advanced mathematics step by step. It begins with sets, maps and how a proof works, and goes on to topology (the study of shape), lattices (regular grids of points, and also ways of putting things in order) and rings (systems in which you can add and multiply). The last lessons are about questions that are being worked on now.
+
+It has 49 lessons with films, exercises and pieces that you can try out by hand. A narrator can read every section to you, in one of four voices.
+
+It used to be called Shape and Order. The address of this page still says so.
 
 ## Install
-Take the file for your system from the [newest version](https://github.com/LordTaliesyn/shape-and-order-downloads/releases/latest).
+Take the file for your system from the [newest version](https://github.com/LordTaliesyn/shape-and-order-downloads/releases/latest). The links at the top of that page are the ones you need. The many other files are fetched by the program itself.
 
-| System | File | How |
-|---|---|---|
-| Windows 10 or 11 | `ShapeAndOrder-Setup-….exe` | Open it. It needs no administrator. |
-| Fedora, openSUSE | `shape-and-order-….rpm` | `cd ~/Downloads && sudo dnf install ./shape-and-order-*.rpm` |
-| Debian, Ubuntu, Mint | `shape-and-order_….deb` | `cd ~/Downloads && sudo apt install ./shape-and-order_*.deb` |
+**Windows 10 or 11** (about 37 MB): download the file that begins with `GroundToFrontier-Setup` and open it. You do not need to be an administrator.
 
-The installers are not signed, so Windows may say that it does not know the publisher. Choose "More info" and then "Run anyway".
-The other files are for the program's own updates. It looks for them by itself, and sends nothing about you. You can turn that off in its settings.
+**Linux** (about 29 MB): download the file for your system. Then open a terminal and paste the two lines for it. They look in your Downloads folder, so change the first line if you saved the file somewhere else. If an older download of the program is still there, delete it first.
+
+Fedora, the file that ends in `.rpm`:
+```bash
+cd ~/Downloads
+sudo dnf install ./ground-to-frontier-*.rpm
+```
+openSUSE, the same `.rpm` file:
+```bash
+cd ~/Downloads
+sudo zypper install --allow-unsigned-rpm ./ground-to-frontier-*.rpm
+```
+Debian, Ubuntu or Mint, the file that ends in `.deb`:
+```bash
+cd ~/Downloads
+sudo apt install ./ground-to-frontier_*.deb
+```
+
+It needs a 64-bit Intel or AMD processor. The installers are not signed, so Windows may say that it does not know the publisher. Then choose "More info" and "Run anyway".
+
+Then start it from the menu of your system, where it is called Ground to Frontier. If you have the old program, the new one takes its place, and your progress stays.
+
+## What it fetches later
+- **Lessons.** A lesson fetches its films and narration when you open it for the first time, or with another narrator. That is usually about 3 MB. They stay on your computer, so the lesson then works without a network. Without a connection you can still read every lesson and do its exercises.
+- **Updates.** The program looks for a new version by itself. You can turn that off under Settings, "Update by itself". Lessons still fetch their films and narration then.
+
+The program sends nothing about you or your progress. Lessons and updates come from GitHub, which sees your internet address and which files are asked for, as with every download.
 
 ## Something is wrong?
 Please [report it](https://github.com/LordTaliesyn/shape-and-order-downloads/issues). You need a GitHub account, and everybody can read what you write there, so leave out anything private.
