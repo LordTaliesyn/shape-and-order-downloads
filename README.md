@@ -2,7 +2,7 @@
 
 Ground to Frontier is a program for Windows and Linux that teaches advanced mathematics step by step. It begins with sets, maps and how a proof works, and goes on to topology (the study of shape), lattices (regular grids of points, and also ways of putting things in order) and rings (systems in which you can add and multiply). The last lessons are about questions that are being worked on now.
 
-It has 49 lessons with films, exercises and pieces that you can try out by hand. A narrator can read every section to you, in one of four voices.
+It has 49 lessons with films, exercises and pieces that you can try out by hand. They stand on maps: the basics in the middle, and deeper maps that branch off from them. Many stops on the maps are still to be written. A narrator can read every section to you, in one of four voices.
 
 It used to be called Shape and Order. The address of this page still says so.
 
@@ -35,6 +35,7 @@ Then start it from the menu of your system, where it is called Ground to Frontie
 
 ## What it fetches later
 - **Lessons.** A lesson fetches its films and narration when you open it for the first time, or with another narrator. That is usually about 3 MB. They stay on your computer, so the lesson then works without a network. Without a connection you can still read every lesson and do its exercises.
+- **The rest of a category.** When a lesson has been open for a minute, the other lessons of its category follow in the background, with the narrator you have chosen. That is 4 to 80 MB for a category. Then all of it works without a network. You can turn that off under Settings, "Download the rest of a category".
 - **Updates.** The program looks for a new version by itself. You can turn that off under Settings, "Update by itself". Lessons still fetch their films and narration then.
 
 The program sends nothing about you or your progress. Lessons and updates come from GitHub, which sees your internet address and which files are asked for, as with every download.
