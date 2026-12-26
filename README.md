@@ -1,8 +1,8 @@
 # Ground to Frontier
 
-Ground to Frontier is a program for Windows and Linux that teaches advanced mathematics step by step. It begins with a refresher of school algebra, then sets, maps and how a proof works, and goes on to topology (the study of shape), lattices (regular grids of points, and also ways of putting things in order) and rings (systems in which you can add and multiply). The last lessons are about questions that are being worked on now.
+Ground to Frontier is a program for Windows and Linux that teaches advanced mathematics step by step. It begins with a refresher of school algebra and trigonometry, then sets, maps and how a proof works, and goes on to topology (the study of shape), lattices (regular grids of points, and also ways of putting things in order) and rings (systems in which you can add and multiply). The last lessons are about questions that are being worked on now.
 
-It has 59 lessons with films, exercises and pieces that you can try out by hand. They stand on maps: the basics in the middle, and deeper maps that branch off from them. Many stops on the maps are still to be written. A narrator can read every section to you, in one of four voices. The ten algebra lessons are new. Their films and narration come later.
+It has 69 lessons with films, exercises and pieces that you can try out by hand. They stand on maps: the basics in the middle, and deeper maps that branch off from them. Many stops on the maps are still to be written. A narrator can read every section to you, in one of four voices. The ten algebra and the ten trigonometry lessons are new. Their films and narration come later.
 
 It used to be called Shape and Order. The address of this page still says so.
 
@@ -31,7 +31,7 @@ sudo apt install ./ground-to-frontier_*.deb
 
 It needs a 64-bit Intel or AMD processor. The installers are not signed, so Windows may say that it does not know the publisher. Then choose "More info" and "Run anyway".
 
-Then start it from the menu of your system, where it is called Ground to Frontier. If you have the old program, the new one takes its place, and your progress stays. A new installation first shows 49 lessons. The other ten appear once the program has fetched its update, which it does by itself, and you have opened it again.
+Then start it from the menu of your system, where it is called Ground to Frontier. If you have the old program, the new one takes its place, and your progress stays. A new installation first shows 49 lessons. The others appear once the program has fetched its update, which it does by itself, and you have opened it again.
 
 ## What it fetches later
 - **Lessons.** A lesson fetches its films and narration when you open it for the first time, or with another narrator. That is usually about 3 MB. They stay on your computer, so the lesson then works without a network. Without a connection you can still read every lesson and do its exercises.
