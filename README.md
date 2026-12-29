@@ -2,7 +2,7 @@
 
 Ground to Frontier is a program for Windows and Linux that teaches advanced mathematics step by step. It begins with a refresher of school algebra and trigonometry, then logic, sets, maps and how a proof works, then vectors and matrices, and goes on to topology (the study of shape), lattices (regular grids of points, and also ways of putting things in order) and rings (systems in which you can add and multiply). The last lessons are about questions that are being worked on now.
 
-It has 135 lessons with films, exercises and pieces that you can try out by hand. They stand on maps: the basics in the middle, and deeper maps that branch off from them. Many stops on the maps are still to be written. A narrator can read every section to you, in one of four voices. Most lessons on the basics maps are new. All lessons can be read aloud. The algebra lessons have their films, and the other new lessons get theirs later.
+It has 135 lessons with films, exercises and pieces that you can try out by hand. They stand on maps: the basics in the middle, and deeper maps that branch off from them. Many stops on the maps are still to be written. A narrator can read every section to you, in one of four voices. Most lessons on the basics maps are new. All lessons can be read aloud. The lessons from school algebra to calculus have their films and pieces, and the other new lessons get theirs later.
 
 It used to be called Shape and Order. The address of this page still says so.
 
